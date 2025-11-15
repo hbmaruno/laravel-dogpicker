@@ -1,0 +1,12 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f7f7f7}
+.nav{background:#fff;padding:12px 20px;border-bottom:1px solid #eee}
+.nav-inner{display:flex;gap:16px;align-items:center}
+.container{max-width:960px;margin:24px auto;padding:0 16px}
+.breeds-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.breed-card{background:#fff;padding:10px;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.06);text-align:center}
+.breed-card img{width:120px;height:100px;object-fit:cover}
+.btn-like{display:inline-block;margin-top:8px;padding:6px 10px;border-radius:4px;border:0;background:#007bff;color:#fff;cursor:pointer}
+.btn-like[disabled]{opacity:.5;cursor:not-allowed}
+.user-card{background:#fff;padding:10px;border-radius:6px;margin-bottom:12px}
+.alert{background:#e6ffed;padding:10px;border:1px solid #c8f7d6;margin-bottom:12px}
+.errors{background:#ffe6e6;padding:8px;border:1px solid #f1c0c0}
